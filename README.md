@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Aarya 👋
 
-<!--
-**AaryaPhansalkar/AaryaPhansalkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSE student in Electrical Engineering at the University of Pennsylvania, working on analog/mixed-signal circuits, semiconductor devices and quantum hardware. Before Penn, I spent three years as a software engineer at UBS building CI/CD pipelines and running production releases.
 
-Here are some ideas to get you started:
+### What I work on
+- **Analog IC design:** CMOS amplifiers in Cadence Virtuoso/Spectre (GPDK180)
+- **Embedded systems:** STM32, ATMega328, sensor interfacing, UART/I2C
+- **Test & measurement:** bench characterization, automated test scripts in Python
+- **Next:** nanofabrication and quantum device work at Penn's Singh Center (from Jan 2027)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured project
+**Two-stage CMOS op amp in 180 nm** (ESE 5720, Penn): spec-to-transistor design with hand analysis and Spectre verification. The optimized design meets every spec within 3 mW: 69.5 MHz GBW, 68.6° phase margin and 62.6 V/µs slew rate. *Repository is private; details available on request.*
+
+### Tools
+Cadence Virtuoso · Spectre · SPICE · MATLAB · Python · C/C++ · Git · Linux · Azure DevOps · Terraform · Kubernetes
+
+📫 phansala@engineering.upenn.edu · [LinkedIn](https://www.linkedin.com/in/aarya-phansalkar-196805208)
