@@ -6,7 +6,6 @@ MSE student in Electrical Engineering at the University of Pennsylvania, working
 - **Analog IC design:** CMOS amplifiers in Cadence Virtuoso/Spectre (GPDK180)
 - **Embedded systems:** STM32, ATMega328, sensor interfacing, UART/I2C
 - **Test & measurement:** bench characterization, automated test scripts in Python
-- **Next:** nanofabrication and quantum device work at Penn's Singh Center (from Jan 2027)
 
 ### Featured project
 **Two-stage CMOS op amp in 180 nm** (ESE 5720, Penn): spec-to-transistor design with hand analysis and Spectre verification. The optimized design meets every spec within 3 mW: 69.5 MHz GBW, 68.6° phase margin and 62.6 V/µs slew rate. *Repository is private; details available on request.*
